@@ -2,9 +2,14 @@
 
 Praktikum **Data Mining — Pertemuan 13: Implementasi Kasus Nyata End-to-End**. Memprediksi siswa yang berisiko tidak lulus matematika dengan enam fase CRISP-DM, dari memahami masalah sampai model siap dipakai.
 
-**Nama:** Ahmad Naufal Azzuhdi  
-**NIM:** 24343029  
-Program Studi Informatika, Universitas Negeri Padang, 2026.
+**Kelompok 8**
+
+| Nama | NIM |
+| --- | --- |
+| Ahmad Naufal Azzuhdi | 24343029 |
+| Dealexa Fatika Dzikra | 24343031 |
+
+Program Studi Informatika, Departemen Teknik Elektronika, Fakultas Teknik, Universitas Negeri Padang, 2026.
 
 ---
 
@@ -22,26 +27,31 @@ Model dibandingkan pada tiga waktu pemakaian:
 
 Kriteria berhasil: **recall ≥ 0,70** dan **precision ≥ 0,50** untuk kelas "tidak lulus".
 
-## Isi repositori
+## Isi folder
 
 ```
-.
+Praktikum_Modul13_CRISPDM/
 ├── README.md
-├── Praktikum_Pertemuan13_CRISPDM.ipynb   # notebook lengkap beserta output
-├── student-mat.csv                       # dataset
-└── model_peringatan_dini_B.joblib        # model skenario B (hasil deployment)
+└── Praktikum_EndToEnd_CRISP-DM.ipynb   # notebook lengkap beserta output
 ```
+
+Dataset tidak perlu diunduh manual karena notebook memuatnya langsung dari internet (file `student-mat.csv`). File model `model_peringatan_dini_B.joblib` dibuat otomatis saat sel Deployment dijalankan.
 
 ## Cara menjalankan
 
-```bash
-pip install pandas numpy matplotlib scikit-learn joblib jupyter
-jupyter notebook Praktikum_Pertemuan13_CRISPDM.ipynb
-```
+1. Pasang pustaka:
 
-Notebook memuat data dari internet. Tanpa internet, ganti `url` pada sel pertama dengan `'student-mat.csv'`.
+   ```bash
+   pip install pandas numpy matplotlib scikit-learn joblib jupyter
+   ```
 
-Memakai model yang sudah disimpan:
+2. Buka dan jalankan notebook (pastikan terhubung internet):
+
+   ```bash
+   jupyter notebook Praktikum_EndToEnd_CRISP-DM.ipynb
+   ```
+
+Memakai model yang dihasilkan setelah notebook dijalankan:
 
 ```python
 import joblib
